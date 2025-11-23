@@ -1,0 +1,2 @@
+# Mini-projects
+Minor projects
